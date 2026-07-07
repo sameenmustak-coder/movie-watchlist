@@ -1,0 +1,160 @@
+/* frontend/src/App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2ff;
+}
+
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 25px;
+}
+
+.add-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.add-card input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.add-card input:focus {
+  border-color: #4f46e5;
+}
+
+.add-card button {
+  padding: 12px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.add-card button:hover {
+  background: #4338ca;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  position: relative;
+}
+
+.movie-card h2 {
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.movie-card p {
+  margin: 8px 0;
+}
+
+.count {
+  font-size: 18px;
+  color: #f97316;
+  font-weight: bold;
+}
+
+.movie-card button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: .3s;
+}
+
+.movie-card button:not(.delete) {
+  background: #16a34a;
+  color: white;
+}
+
+.movie-card button:not(.delete):hover {
+  background: #15803d;
+}
+
+.movie-card button:disabled {
+  background: #86efac;
+  cursor: not-allowed;
+}
+
+.history {
+  display: flex;
+  gap: 6px;
+  margin-top: 18px;
+  margin-bottom: 18px;
+}
+
+.box {
+  width: 36px;
+  height: 36px;
+  background: #e5e7eb;
+  color: #6b7280;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.done {
+  background: #2563eb;
+  color: white;
+}
+
+.delete {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  background: transparent;
+  color: #6b7280;
+  padding: 6px 10px;
+}
+
+.delete:hover {
+  color: red;
+}
+
+@media (max-width: 700px) {
+
+  .add-card {
+    flex-direction: column;
+  }
+
+  .add-card button {
+    width: 100%;
+  }
+
+  .history {
+    flex-wrap: wrap;
+  }
+}
